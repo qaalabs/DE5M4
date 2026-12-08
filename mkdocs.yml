@@ -1,5 +1,5 @@
 # Site name
-site_name: DE5M4 - Apprenticeship Materials
+site_name: Module 4 - Planning Data Engineering Product
 site_url: https://qaalabs.github.io/DE5M4/
 dev_addr: '0.0.0.0:8000'
 
@@ -10,6 +10,12 @@ nav:
 
   - Agenda:
     - Topics: agenda/index.md
+    - Day 4: agenda/day4.md
+
+  - "Day 4 ~ Costing & Presentations":
+    - "Cloud pricing calculators": day4/costing/calculators.md
+    - "👥 More complex calculations": day4/costing/scenarios.md
+    - "EPA presentation briefing": day4/presentation.md
 
   - Resources: resources.md
 
