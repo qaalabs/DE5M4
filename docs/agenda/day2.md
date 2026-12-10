@@ -37,5 +37,4 @@
 - [ ] **Discussion**: Workplace architecture
 
 ## 🎁 Wrap
-- [ ] 
 

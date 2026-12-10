@@ -28,17 +28,14 @@
 - [ ] **Instructions**: [1. Requirements analysis](../day3/storage/1-analysis.md)
 - [ ] **Breakout**: [👥 2. Create conceptual data model](../day3/storage/2-conceptual.md)
 - [ ] **Report-Back**: Present entity-relationship diagram
-- [ ] 
 
 ## ☕ Afternoon break
 
 ## Session 4
 
 - [ ] **Breakout**: [👥 3. Logical model & design decisions](../day3/storage/3-logical.md)
-- [ ] 
 - [ ] DECISIONS-SHARE
 - [ ] **Practice**: [Lab 1 - Create Amazon S3 bucket](../labs/amazon-s3-bucket.md)
 - [ ] **Practice**: [Lab 2 - Core Azure storage products](../labs/azure-storage-products.md)
 - [ ] **Practice**: [Lab 3 - Google Cloud storage](../labs/google-cloud-storage.md)
-- [ ] 
 

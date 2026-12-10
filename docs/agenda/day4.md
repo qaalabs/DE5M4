@@ -48,5 +48,4 @@
 - [ ] **Slides**: 💯 Evaluation
 
 ## 🎁 Wrap
-- [ ] 
 
