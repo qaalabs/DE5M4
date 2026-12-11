@@ -9,8 +9,8 @@
 - Close with S25: "GitHub Actions or Azure Pipelines - which does your workplace use, and what would you gain or lose by switching?"
 
 ```text
-## Azuze DevOps Playground
+## Azure DevOps Playground
 
-- Logon to BUD outsite of the VM (you may already be logged on)
+- Logon to BUD outside of the VM (you may already be logged on)
 - Open this link: https://bud.sso.app.qa.com/lab/azure-devops-playground/
 ```
